@@ -61,7 +61,9 @@
         Estou aprendendo programação e esse é o meu primeiro projeto.
     </p>
 
-    <button>Clique aqui!</button>
+    <button onclick="mostrarMensagem()">Clique aqui!</button> 
+    <p id="mensagem"></p>
+
 
 </div>
 
@@ -77,6 +79,13 @@
     </p>
 
     <button>Clique aqui!</button>
+<script>
+    function mostrarMensagem() {
+        document.getElementById("mensagem").innerText =
+            "💜 Obrigada por visitar meu primeiro site!";
+    }
+</script>
+
 
 </body>
 
